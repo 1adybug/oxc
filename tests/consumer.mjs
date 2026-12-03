@@ -56,7 +56,7 @@ export function install(name, tools, typeAware = false) {
     }
 
     if (typeAware) {
-        devDependencies.tsrs = workspace.devDependencies.tsrs
+        devDependencies["oxlint-tsgolint"] = workspace.devDependencies["oxlint-tsgolint"]
         devDependencies.typescript = workspace.devDependencies.typescript
     }
 

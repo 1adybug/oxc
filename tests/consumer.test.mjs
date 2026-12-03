@@ -620,9 +620,9 @@ test("layout policies cover multiline groups, class modes and dangerous nested c
 })
 
 test("ordinary lint picks up type-aware root configuration and explicit JS and React style rules", () => {
-    assert.ok(existsSync(join(both, "node_modules", "tsrs", "package.json")))
-    assert.equal(existsSync(join(both, "node_modules", "oxlint-tsgolint")), false)
-    const dir = project(both, "personal-defaults", { react: "*", tsrs: "*" }, "react:{recommended:false}")
+    assert.ok(existsSync(join(both, "node_modules", "oxlint-tsgolint", "package.json")))
+    assert.equal(existsSync(join(both, "node_modules", "tsrs")), false)
+    const dir = project(both, "personal-defaults", { react: "*", "oxlint-tsgolint": "*" }, "react:{recommended:false}")
     write(dir, "tsconfig.json", { compilerOptions: { strict: true, module: "NodeNext", target: "ES2022" }, include: ["types.ts"] })
     write(dir, "types.ts", "/** @deprecated use fresh */\nexport function legacy() { return 1 }\nexport const n = legacy()\n")
 

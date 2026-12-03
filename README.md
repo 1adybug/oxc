@@ -28,10 +28,10 @@ pnpm add -D oxlint@1.96.0 ../oxc/luzixu-oxlint-0.1.0.tgz
 pnpm add -D oxfmt@0.81.0 ../oxc/luzixu-oxfmt-0.1.0.tgz
 ```
 
-需要类型感知 lint 时，在同一项目安装 `tsrs`。使用 TypeScript 7 的项目可继续用 `tsc` 做独立的类型检查。
+需要类型感知 lint 时，在同一项目安装 `oxlint-tsgolint`。使用 TypeScript 7 的项目可用 `tsc --noEmit` 做全量类型检查。
 
 ```sh
-pnpm add -D tsrs@7.1.0-beta.tsrs9
+pnpm add -D oxlint-tsgolint@7.0.2009
 ```
 
 在项目根目录创建两个配置文件。
@@ -61,7 +61,7 @@ pnpm exec oxfmt --check
 
 ## 开发与验证
 
-本仓库使用 TypeScript 7.0.2 编译和检查类型。Oxlint 的类型感知诊断由 tsrs 提供。
+本仓库使用 TypeScript 7.0.2 编译和检查类型。Oxlint 的类型感知诊断由 `oxlint-tsgolint` 的 Go 后端提供。
 
 ```sh
 pnpm run check
