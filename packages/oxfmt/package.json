@@ -1,0 +1,29 @@
+{
+    "name": "@luzixu/oxfmt",
+    "version": "0.1.0",
+    "description": "Shareable Oxfmt configuration for @luzixu projects",
+    "files": [
+        "dist"
+    ],
+    "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        }
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "tsc -p .",
+        "check": "tsc --noEmit",
+        "prepack": "tsc -p ."
+    },
+    "peerDependencies": {
+        "oxfmt": "^0.81.0"
+    },
+    "engines": {
+        "node": "^22.18.0 || >=24.0.0"
+    }
+}

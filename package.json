@@ -1,0 +1,22 @@
+{
+    "name": "luzixu-oxc-workspace",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "pnpm -r run build",
+        "check": "pnpm -r run check",
+        "lint": "pnpm run build && oxlint --deny-warnings",
+        "test": "pnpm run build && node --test tests/*.test.mjs",
+        "format": "oxfmt",
+        "format:check": "oxfmt --check"
+    },
+    "devDependencies": {
+        "@luzixu/oxlint": "workspace:*",
+        "@types/node": "^24.10.0",
+        "oxfmt": "0.81.0",
+        "oxlint": "1.96.0",
+        "tsrs": "7.1.0-beta.tsrs9",
+        "typescript": "7.0.2"
+    },
+    "packageManager": "pnpm@11.10.0"
+}

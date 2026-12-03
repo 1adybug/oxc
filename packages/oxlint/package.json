@@ -1,0 +1,37 @@
+{
+    "name": "@luzixu/oxlint",
+    "version": "0.1.0",
+    "description": "Shareable Oxlint configuration and project rules for @luzixu",
+    "files": [
+        "dist"
+    ],
+    "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        },
+        "./plugin": {
+            "types": "./dist/plugin.d.ts",
+            "default": "./dist/plugin.js"
+        }
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "tsc -p .",
+        "check": "tsc --noEmit",
+        "prepack": "tsc -p ."
+    },
+    "dependencies": {
+        "@oxlint/plugins": "1.96.0",
+        "get-tsconfig": "^4.14.3"
+    },
+    "peerDependencies": {
+        "oxlint": "^1.96.0"
+    },
+    "engines": {
+        "node": "^22.18.0 || >=24.0.0"
+    }
+}
